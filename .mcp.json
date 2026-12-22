@@ -2,6 +2,6 @@
   "windsor-retail-ads": {
     "type": "http",
     "url": "https://mcp.windsor.ai",
-    "description": "Windsor.ai for Retail Ads: Amazon Ads, Amazon DSP, Walmart Connect and Criteo data and changes, with Amazon Seller Central, Amazon Vendor Central and Walmart Marketplace sales"
+    "description": "Windsor.ai for Retail Ads: Amazon Ads, Criteo, Amazon DSP and Walmart Connect data and changes, with Amazon Seller Central, Amazon Vendor Central and Walmart Marketplace sales"
   }
 }
